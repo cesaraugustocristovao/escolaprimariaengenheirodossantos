@@ -1,0 +1,493 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: 2s;
+}
+
+section {
+  scroll-margin-top: 60px;
+}
+
+body {
+  color: #2c3e50;
+  line-height: 1.6;
+  background-color: #f5f7fa;
+}
+
+header {
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  position: fixed;
+  padding: 10px 10px;
+  background-color: #add8e6;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.header-flex {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-logo {
+  gap: 12px;
+  display: flex;
+  align-items: center;
+}
+
+.header-title {
+  display: flex;
+  font-weight: bold;
+  flex-direction: column;
+}
+
+header .logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+.nav-principal {
+  padding: 8px 0;
+}
+
+.nav-links {
+  gap: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  align-items: center;
+}
+
+.nav-links a {
+  gap: 6px;
+  display: flex;
+  padding: 6px 0;
+  font-weight: 500;
+  color: #1e2f3e;
+  transition: 0.15s;
+  font-size: 0.98rem;
+  align-items: center;
+  border-bottom: 3px solid transparent;
+}
+
+.nav-links a:hover {
+  color: #0066cc;
+  border-bottom-color: #0066cc;
+}
+
+.btn-primary {
+  border: none;
+  width: 150px;
+  padding: 10px;
+  font-size: 16px;
+  color: #1e2f3e;
+  border-radius: 5px;
+  background-color: #ff69b4;
+}
+
+.btn-primary:hover {
+  cursor: pointer;
+  background-color: #ff69b4;
+}
+
+.main-content {
+  padding-top: 6rem;
+}
+
+.container-bas {
+  padding: 20px 0 10px;
+  position: relative;
+}
+
+/* container-content agora não força layout; usamos Bootstrap grid */
+.container-content {
+  display: block;
+}
+
+.side-left {
+  /* deixamos o Bootstrap controlar colunas; apenas estilo de conteúdo */
+  margin-left: 0;
+  max-width: none;
+}
+
+.side-left-title {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #ff69b4;
+  margin-bottom: 20px;
+}
+
+.side-left-subtitle {
+  max-width: 600px;
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+
+.side-left-button {
+  gap: 20px;
+  display: flex;
+  margin-bottom: 40px;
+}
+
+.side-right {
+  margin-right: 0;
+  max-width: none;
+}
+
+.side-right img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.container-inf {
+  padding: 80px 20px;
+  background-color: #ffff;
+}
+
+.card-grid {
+  /* grid controlado pelo Bootstrap (.row / .col-*) */
+  margin-top: 50px;
+}
+
+.card-inst {
+  background-color: #add8e6;
+  border-radius: 10px;
+  padding: 40px 30px;
+  text-align: center;
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.card-inst-title {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.card-list {
+  list-style: none;
+  margin: 30px 0;
+}
+
+.card-inst.middle {
+  background-color: #0066cc;
+  color: #ffff;
+  transform: scale(1.05);
+}
+
+.card-inst-content {
+  font-weight: 200;
+  margin-bottom: 20px;
+}
+
+.education {
+  padding: 80px 20px;
+}
+
+.container-education {
+  max-width: 99%;
+  margin: auto;
+}
+
+.education-title {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: bold;
+  color: #ff69b4;
+  margin-bottom: 20px;
+}
+
+.education-description {
+  text-align: center;
+  font-size: 1.3rem;
+  margin-bottom: 50px;
+}
+
+/* .education-card: grid controlado pelo Bootstrap */
+
+.block {
+  background-color: #add8e6;
+  padding: 25px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.block h2 {
+  line-height: 1.6;
+}
+
+.block ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.block ul li {
+  margin-bottom: 8px;
+}
+
+.staff {
+  padding: 80px 20px;
+  background-color: #ffff;
+}
+
+.container-staff {
+  max-width: 99%;
+  margin: auto;
+}
+
+.staff-title {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: bold;
+  color: #ff69b4;
+  margin-bottom: 20px;
+}
+
+.staff-description {
+  text-align: center;
+  font-size: 1.3rem;
+  margin-bottom: 50px;
+}
+
+/* .staff-grid: grid controlado pelo Bootstrap (.row) */
+
+.staff-card {
+  background-color: #add8e6;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.staff-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+  object-fit: cover;
+  margin-bottom: 5px;
+}
+
+.discipline {
+  padding: 60px 20px;
+}
+
+.container-discipline {
+  max-width: 99%;
+  margin: auto;
+}
+
+.discipline-title {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: bold;
+  color: #ff69b4;
+  margin-bottom: 20px;
+}
+
+.discipline-description {
+  text-align: center;
+  font-size: 1.3rem;
+  margin-bottom: 50px;
+}
+
+/* .discipline-card: grid controlado pelo Bootstrap */
+
+.gallery {
+  padding: 80px 20px;
+  margin-bottom: 5rem;
+}
+
+.container-gallery {
+  max-width: 99%;
+  margin: auto;
+}
+
+.gallery-title {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: bold;
+  color: #ff69b4;
+  margin-bottom: 20px;
+}
+
+.gallery-description {
+  text-align: center;
+  font-size: 1.3rem;
+  margin-bottom: 50px;
+}
+
+.gallery-card {
+  /* visual fallback if any CSS grid remains; markup uses Bootstrap rows */
+  gap: 20px;
+}
+
+.gallery-card .item img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.gallery-card .item img:hover {
+  transform: scale(1.03);
+}
+
+.contact {
+  padding: 80px 0;
+  background-color: #ffff;
+}
+
+/* Responsive overrides to ensure stacking on small devices */
+@media (max-width: 767.98px) {
+  .container-content {
+    flex-direction: column;
+  }
+
+  .side-left,
+  .side-right {
+    max-width: 100%;
+    margin: 0 0 20px 0;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .education-card,
+  .discipline-card,
+  .staff-grid,
+  .gallery-card,
+  .footer-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .staff-card img {
+    height: auto;
+  }
+
+  header .logo {
+    width: 48px;
+    height: 48px;
+  }
+
+  .side-left-title {
+    font-size: 2rem;
+  }
+}
+
+.contact-title {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: bold;
+  color: #ff69b4;
+  margin-bottom: 20px;
+}
+
+.contact-description {
+  text-align: center;
+  font-size: 1.3rem;
+  margin-bottom: 50px;
+}
+
+.contact-content {
+  display: flex;
+  padding: 20px;
+  gap: 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 300px;
+}
+
+.contact-form {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contact-form button {
+  width: 100%;
+}
+
+.footer {
+  background-color: #1e2f3e;
+  color: #ffffff;
+  padding: 60px 20px 20px;
+}
+
+.container-footer {
+  max-width: 100%;
+  margin: auto;
+}
+
+.footer-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-col h3,
+.footer-col h4 {
+  margin-bottom: 15px;
+  color: #ff69b4;
+}
+
+.footer-col p {
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  margin-bottom: 8px;
+}
+
+.footer-col ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #ff69b4;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #ffffff30;
+  padding-top: 15px;
+  font-size: 0.9rem;
+}
